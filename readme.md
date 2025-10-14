@@ -144,7 +144,7 @@ gunicorn main:app
 
 ## 👨‍💻 Author
 
-Developed by \[Your Name].
+Developed by Sethu Pravallika
 
 ---
 
